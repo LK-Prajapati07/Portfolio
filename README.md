@@ -1,63 +1,121 @@
-# Sudhanva Nadiger — Portfolio
+# Lalit Kumar — Portfolio
 
-A modern, responsive developer portfolio built with React, TypeScript, and Tailwind CSS. Features a dark-first design with an optional light theme, smooth animations, and interactive UI elements.
+A modern, responsive developer portfolio showcasing my journey as a **B.Tech CSE – AI & ML student, AI Engineer, Full Stack Developer, and Open Source Contributor**.
 
-**Live:** [sudhanvanadiger.vercel.app](https://sudhanvanadiger.vercel.app/)
+Built with React, TypeScript, Tailwind CSS, and modern web technologies, the portfolio highlights my technical skills, projects, learning journey, and contributions to the open-source community.
+
+**Live:** [lk-prajapati07.github.io/Portfolio](https://lk-prajapati07.github.io/Portfolio/)
+
+**GitHub:** [LK-Prajapati07](https://github.com/LK-Prajapati07)  
+**LinkedIn:** [Lalit Kumar](https://www.linkedin.com/in/lalitprajapati07/)
 
 ## Tech Stack
 
-- **Framework:** React 18 + Vite 5
-- **Language:** TypeScript
-- **Styling:** Tailwind CSS 3.4 with CSS custom properties (HSL theming)
-- **Animations:** Framer Motion, Lottie (lottie-react)
+- **Frontend:** React, TypeScript, JavaScript
+- **Build Tool:** Vite
+- **Styling:** Tailwind CSS, CSS3
+- **Animations:** Framer Motion, GSAP
 - **Icons:** Lucide React, React Icons
-- **Deployment:** Vercel
+- **Backend Technologies:** Node.js, Express.js, REST APIs
+- **Database:** MongoDB, Firebase
+- **AI & ML:** Python, Machine Learning, Deep Learning, Generative AI
+- **Deployment:** GitHub Pages
+- **Version Control:** Git, GitHub
 
 ## Features
 
-- Dark mode as default with toggleable light theme
-- Custom animated cursor with magnetic hover effects on links and buttons
-- Infinite scrolling marquee keyword strip
-- Lottie animations (hero section, education section, loading screen)
-- Active section highlighting in navbar via IntersectionObserver
-- Paginated open-source contributions with org filtering
-- Scroll-to-top button and floating TL;DR shortcut
-- Responsive design across all breakpoints
-- Smooth scroll with hash-based navigation
+- Modern, responsive portfolio design
+- Dark-first interface with a clean visual experience
+- Smooth animations and interactive UI elements
+- Dedicated sections for skills and technologies
+- Project showcase with technology descriptions
+- Open-source contributions and developer experience
+- Professional profile and social media links
+- Responsive layouts across desktop, tablet, and mobile devices
+- Optimized production build using Vite
+- Automated deployment through GitHub Actions
 
-## Sections
+## Portfolio Sections
 
 | Section | Description |
-|---------|-------------|
-| Hero | Introduction with Lottie animation, social links, and CTAs |
-| Experience | Timeline of work experience at Nutanix, Flipkart, Appleute, and more |
-| Skills | Interactive grid of tech skills grouped by category |
-| Education | Academic background with institution logo and Lottie animation |
-| Projects | Project showcase with icons and tech stack tags |
-| Open Source | Paginated list of open-source contributions across multiple orgs |
-| TL;DR | Quick summary with key stats and a stylized code block |
-| Contact | Profile photo, social links, email, and resume |
+|---|---|
+| Hero | Introduction, professional identity, and social links |
+| About | My background, interests, and journey in technology |
+| Skills | Programming languages, frameworks, and technical skills |
+| Experience | Open-source contributions and relevant experience |
+| Projects | AI/ML, Full Stack, and software development projects |
+| Open Source | Contributions and involvement in open-source communities |
+| Education | B.Tech CSE – AI & ML academic background |
+| Contact | Professional links and contact information |
+
+## Featured Projects
+
+Some of my development interests and project areas include:
+
+- **Agenis AI:** Multi-agent AI system using LangGraph and modern full-stack technologies.
+- **Network Intrusion Detection System:** Machine learning and deep learning approaches for network attack detection.
+- **Online Transaction Fraud Detection:** Graph-based and machine learning approaches for detecting fraudulent transactions.
+- **CT Scan Classification:** Deep learning-based medical image classification using CNNs and Vision Transformers.
+
+## Education
+
+**B.Tech – Computer Science and Engineering (Artificial Intelligence & Machine Learning)**
+
+Sharda University, Agra
+
+Expected Graduation: 2028
 
 ## Getting Started
 
+Follow these steps to run the portfolio locally.
+
+### Clone the Repository
+
 ```bash
-# Install dependencies
+git clone https://github.com/LK-Prajapati07/Portfolio.git
+```
+
+### Navigate to the Project
+
+```bash
+cd Portfolio
+```
+
+### Install Dependencies
+
+```bash
 npm install
+```
 
-# Start dev server
+### Start Development Server
+
+```bash
 npm run dev
+```
 
-# Build for production
+### Build for Production
+
+```bash
 npm run build
 ```
 
-## Inspiration
+The production-ready files will be generated inside the `dist` directory.
 
-- [devar.sh](https://www.devar.sh/)
-- [utkarshkumar.vercel.app](https://utkarshkumar.vercel.app/)
-- [parthsharma.me](https://parthsharma.me/)
-- [parthmittal.netlify.app](https://parthmittal.netlify.app/)
+## Deployment
+
+This portfolio is deployed using **GitHub Pages** with GitHub Actions.
+
+Every push to the `main` branch automatically triggers the deployment workflow, which installs dependencies, builds the application, and publishes the production output.
+
+**Live Website:** https://lk-prajapati07.github.io/Portfolio/
+
+## Connect With Me
+
+- **GitHub:** https://github.com/LK-Prajapati07
+- **LinkedIn:** https://www.linkedin.com/in/lalitprajapati07/
+
+I'm passionate about Artificial Intelligence, Machine Learning, Full Stack Development, problem-solving, and contributing to open-source projects.
 
 ## License
 
-Feel free to use this as a template for your own portfolio. Contributions are welcome.
+This project is available as a portfolio template for learning and inspiration. Please give appropriate credit if you reuse substantial parts of the original design or implementation.
